@@ -90,8 +90,8 @@ github.com/gotd/log/logzap v0.1.1 h1:O6l7d8HUbODe+UMcrM47eXYDwdJ6RNmpQejLjrlcEIQ
 github.com/gotd/log/logzap v0.1.1/go.mod h1:5ObZkITbfhbsBOLzBkzmMk9QxXc0eNQpimau7zRL+Y8=
 github.com/gotd/neo v0.1.5 h1:oj0iQfMbGClP8xI59x7fE/uHoTJD7NZH9oV1WNuPukQ=
 github.com/gotd/neo v0.1.5/go.mod h1:9A2a4bn9zL6FADufBdt7tZt+WMhvZoc5gWXihOPoiBQ=
-github.com/gotd/td v0.170.0 h1:1E+aJYYNTgdwis+HYvDXEb2eDCsCTLCG1wy+5Dx+P7o=
-github.com/gotd/td v0.170.0/go.mod h1:6TGwaNH/9R2aDgGSUVwLPq1Q7yzJ+eiynKA9JVhDV6I=
+github.com/gotd/td v0.177.0 h1:cgU3DmRMlC+cjXy718uOwvCM7zT5iGZss8kS4AssZEM=
+github.com/gotd/td v0.177.0/go.mod h1:YLyTwY41uDQycrhoYBPhJC4QxL1JDyfBCCVzFrrUFvk=
 github.com/gotd/teled v0.5.0 h1:jcO5sMVPCKLMBvBOrauhPzGIaxv6bxvmkJ6V9cftKto=
 github.com/gotd/teled v0.5.0/go.mod h1:7jbroRefOZTTvWZiQrBxyThCcIa1USrLfhEG8Gt7taU=
 github.com/jackc/pgerrcode v0.0.0-20240316143900-6e2875d9b438 h1:Dj0L5fhJ9F82ZJyVOmBx6msDp/kfd1t9GRfny/mfJA0=
