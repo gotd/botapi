@@ -23,7 +23,7 @@ jobs:
       - name: Lint
         # v8+ installs golangci-lint v2, which the .golangci.yml (version "2")
         # requires; the v6 line defaults to v1 and rejects the config.
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.2
           args: --timeout 5m
